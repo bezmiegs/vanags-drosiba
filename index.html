@@ -60,7 +60,7 @@ a{color:inherit}a:hover{color:#ffffff}
 .vd .pad{padding-left:20px;padding-right:20px}
 .vd .dat{display:none!important}.vd .mob{display:block}
 .vd .hero{min-height:0!important}.vd .hero-t{padding-top:112px!important}
-.vd section,.vd footer{text-align:center}.vd h2{text-align:center!important}.vd summary{padding-left:40px!important;padding-right:40px!important}.vd .liela{max-width:none!important}
+.vd section,.vd footer{text-align:center}.vd footer{justify-content:center!important}.vd h2{text-align:center!important}.vd [aria-label="Pieteikuma forma"] h2{text-align:left!important}.vd summary{padding-left:40px!important;padding-right:40px!important}.vd .liela{max-width:none!important}
 .vd header>a{margin:0 auto!important}.vd .l1{left:89.6%;top:58.4%;width:42%}.vd .l2,.vd .s2{display:none}.vd .s1{-webkit-mask-image:radial-gradient(ellipse 62% 52% at 90% 66%,#000 8%,transparent);mask-image:radial-gradient(ellipse 62% 52% at 90% 66%,#000 8%,transparent)}
 .vd header>.izv{position:absolute;right:10px;top:30px}.vd h1,.vd section p{margin-left:auto!important;margin-right:auto!important}
 .vd .rinda>div,.vd .fin>div>div{justify-content:center}.vd .rinda>button{justify-self:center!important}.vd .fin>img{margin:0 auto}
@@ -179,7 +179,7 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 </div>
 </section>
 
-<footer class="pad" style="padding-top: 28px; padding-bottom: 28px; font-size: 15px; color: #bcbcc0">SIA „Vanags drošība”, reģ. nr. 40103272390</footer>
+<footer class="pad" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding-top: 28px; padding-bottom: 28px; border-top: 1px solid #3b3b3e; font-size: 15px; color: #bcbcc0"><span>SIA „Vanags drošība”, reģ. nr. 40103272390</span><span>Izmantojot šo lapu, jūs piekrītat mūsu <a href="privatuma-politika.html">privātuma politikai</a>.</span></footer>
 
 <div class="zvans paslepta" style="display: none; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 48px; gap: 10px; position: sticky; bottom: 0; z-index: 20; padding: 10px 16px; background: #0c0c0d; border-top: 1px solid #3b3b3e">
 <a href="tel:+37129418399" style="box-sizing: border-box; border: 2px solid #dcdcdc; border-radius: 16px; padding: 10px; text-align: center; text-decoration: none; font-weight: 700; font-size: 18px; line-height: 24px">Zvanīt</a>
@@ -260,8 +260,8 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 <input id="vards" type="text" autocomplete="name" style="box-sizing: border-box; width: 100%; padding: 12px 14px; font: 400 17px/24px 'Sofia Sans', sans-serif; color: #f1f1f1; background: #0c0c0d; border: 1px solid #77777c; border-radius: 12px">
 <label for="talrunis" style="display: block; margin: 18px 0 6px; font-size: 15px">Tālrunis</label>
 <input id="talrunis" type="tel" autocomplete="tel" placeholder="29 123 456" style="box-sizing: border-box; width: 100%; padding: 12px 14px; font: 400 17px/24px 'Sofia Sans', sans-serif; color: #f1f1f1; background: #0c0c0d; border: 1px solid #77777c; border-radius: 12px">
-<label for="piekritu" style="display: flex; gap: 12px; margin-top: 18px; font-size: 15px; line-height: 21px"><input id="piekritu" type="checkbox" style="flex: none; width: 22px; height: 22px; margin: 0; accent-color: #dcdcdc"><span>Piekrītu, ka SIA „Vanags drošība” izmanto manus datus, lai sazinātos par šo pieteikumu.</span></label>
 <a href="paldies.html" data-send style="display: block; box-sizing: border-box; text-align: center; text-decoration: none; margin-top: 18px; border: 0; border-radius: 16px; background: #dcdcdc; color: #0c0c0d; font: 700 18px/24px 'Sofia Sans', sans-serif; padding: 16px; cursor: pointer">Nosūtīt pieteikumu</a>
+<p style="margin: 12px 0 0; font-size: 15px; line-height: 21px; color: #bcbcc0">Nosūtot pieteikumu, jūs piekrītat mūsu <a href="privatuma-politika.html" target="_blank" rel="noopener" style="color: #f1f1f1">privātuma politikai</a>.</p>
 <p role="alert" style="margin: 10px 0 0; min-height: 26px; font-weight: 600; color: #ffb3a8"></p>
 <button type="button" data-back style="min-height: 44px; padding: 0; border: 0; background: none; color: #bcbcc0; font: 500 16px 'Sofia Sans', sans-serif; cursor: pointer">← Atpakaļ</button>
 </div>
@@ -291,7 +291,6 @@ $('[data-send]',L).addEventListener('click',e=>{
   const nr=$('#talrunis').value.replace(/[\s().-]/g,'');
   if($('#vards').value.trim().length<2){err('Ierakstiet savu vārdu.');return $('#vards').focus()}
   if(!/^(\+?371)?[26]\d{7}$/.test(nr)&&!/^\+(?!371)\d{8,15}$/.test(nr)){err('Pārbaudiet numuru, piemēram, 29 123 456.');return $('#talrunis').focus()}
-  if(!$('#piekritu').checked){err('Atzīmējiet piekrišanu, lai varam piezvanīt.');return $('#piekritu').focus()}
   location.href='paldies.html'; /* Forma vēl nav pieslēgta: dati nekur netiek sūtīti */
 });
 const J=$('.zvans'),out=e=>{const r=e.getBoundingClientRect();return r.bottom<0||r.top>innerHeight};
