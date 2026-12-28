@@ -6,6 +6,12 @@
 <title>Vanags Drošība | Objektu, pasākumu un kravu apsardze</title>
 <meta name="description" content="Fiziskā un tehniskā apsardze: objekti, pasākumi, kravas, videonovērošana un signalizācija.">
 <meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vanags Drošība: objektu, pasākumu un kravu apsardze">
+<meta property="og:description" content="Apsargi uz vietas, videonovērošana un signalizācija. Strādājam kopš 2010. gada.">
+<meta property="og:url" content="https://bezmiegs.github.io/vanags-drosiba/">
+<meta property="og:image" content="https://bezmiegs.github.io/vanags-drosiba/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <link rel="icon" href="./logo.svg" type="image/svg+xml">
 <style>
 @font-face{font-family:'Sofia Sans';src:url(./sofia-sans-latin-ext-wght-normal.woff2) format('woff2');font-weight:1 1000;font-display:swap;unicode-range:U+100-2AF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20CF}
@@ -34,7 +40,7 @@ a{color:inherit}a:hover{color:#ffffff}
 .vd .foto{position:relative!important;margin-top:-44px!important}.vd .ena{background:linear-gradient(#0c0c0d,transparent 38%,transparent 86%,#0c0c0d)!important}
 .vd .duo{grid-template-columns:minmax(0,1fr)!important;gap:40px!important}
 .vd .fin{grid-template-columns:minmax(0,1fr)!important;gap:32px!important}.vd .fin>img{width:150px!important}
-.vd .zvans{display:grid!important}
+.vd .zvans{display:grid!important;transition:opacity .2s}.vd .zvans.paslepta{visibility:hidden;opacity:0}
 }
 
 html{scroll-behavior:smooth}[hidden]{display:none!important}
@@ -59,7 +65,7 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 <div class="hero-t pad" style="position: relative; z-index: 1; padding-top: 126px">
 <h1 style="margin: 0; max-width: 11.5em; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: clamp(52px, 8.4vw, 136px); line-height: 0.92; text-transform: uppercase; text-wrap: balance">Sargājam objektus, pasākumus un kravas</h1>
 <p style="margin: 20px 0 24px; max-width: 680px; font-size: 20px; line-height: 1.4; text-wrap: balance">Apsargi uz vietas, videonovērošana un signalizācija. Strādājam kopš 2010.&nbsp;gada.</p>
-<button type="button" data-open="" style="border: 0; border-radius: 16px; background: #dcdcdc; color: #0c0c0d; font: 700 18px/24px 'Sofia Sans', sans-serif; padding: 16px 30px; cursor: pointer">Pieteikt apsardzi</button>
+<button id="poga-augsa" type="button" data-open="" style="border: 0; border-radius: 16px; background: #dcdcdc; color: #0c0c0d; font: 700 18px/24px 'Sofia Sans', sans-serif; padding: 16px 30px; cursor: pointer">Pieteikt apsardzi</button>
 </div>
 <div class="foto" style="position: absolute; left: 0; right: 0; bottom: 0; max-width: 1600px; margin: 0 auto">
 <img class="dat" src="./hero.webp" alt="Divi Vanags Drošība apsargi pie uzņēmuma automašīnām" style="display: block; width: 100%; aspect-ratio: 1920 / 1054; object-fit: cover">
@@ -118,7 +124,7 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 </section>
 
 <section class="faq pad" id="jautajumi" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 40px; padding-top: clamp(64px, 8vw, 116px); padding-bottom: clamp(64px, 8vw, 116px)">
-<h2 style="margin: 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: clamp(44px, 5.4vw, 84px); line-height: 0.92; text-transform: uppercase">Pirms zvanāt</h2>
+<h2 style="margin: 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: clamp(44px, 5.4vw, 84px); line-height: 0.92; text-transform: uppercase">Visbiežāk uzdotie jautājumi&nbsp;</h2>
 <div>
 <details open="" style="border-top: 1px solid #3b3b3e"><summary style="cursor: pointer; padding: 20px 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 700; font-size: 28px; line-height: 1.1">Cik maksā apsardze?</summary><p style="margin: 0; padding-bottom: 24px; max-width: 640px; color: #bcbcc0">Cena ir atkarīga no objekta, stundām un sargu skaita. Pasakiet, kas jāsargā, un sagatavosim piedāvājumu tieši jums.</p></details>
 <details style="border-top: 1px solid #3b3b3e"><summary style="cursor: pointer; padding: 20px 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 700; font-size: 28px; line-height: 1.1">Vai sargājat arī vienu atsevišķu pasākumu?</summary><p style="margin: 0; padding-bottom: 24px; max-width: 640px; color: #bcbcc0">Jā. Sargājam sporta spēles, klubu vakarus un pasākumus ārpus telpām.</p></details>
@@ -132,7 +138,7 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 <img src="./logo.svg" alt="Vanags Drošība logo" style="display: block; width: 360px; height: auto">
 <div>
 <h2 style="margin: 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: clamp(44px, 5.4vw, 84px); line-height: 0.92; text-transform: uppercase; text-wrap: balance">Pastāstiet, kas jāsargā</h2>
-<button class="liela" type="button" data-open="" style="margin: 28px 0; border: 0; border-radius: 16px; background: #dcdcdc; color: #0c0c0d; font: 700 32px/1 'Sofia Sans', sans-serif; padding: 0 16px; cursor: pointer; width: 100%; max-width: 340px; height: 72px; white-space: nowrap">Pieteikt apsardzi</button>
+<button class="liela" id="poga-leja" type="button" data-open="" style="margin: 28px 0; border: 0; border-radius: 16px; background: #dcdcdc; color: #0c0c0d; font: 700 32px/1 'Sofia Sans', sans-serif; padding: 0 16px; cursor: pointer; width: 100%; max-width: 340px; height: 72px; white-space: nowrap">Pieteikt apsardzi</button>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px"><a href="tel:+37129418399" style="font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 48px; line-height: 1.1; text-decoration: none">29 418 399</a></div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 8px"><a href="mailto:info@vanagsdrosiba.lv">info@vanagsdrosiba.lv</a></div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 8px"><span>Smilgu iela 3, Rīga, LV-1024</span></div>
@@ -141,10 +147,27 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 
 <footer class="pad" style="padding-top: 28px; padding-bottom: 28px; font-size: 15px; color: #bcbcc0">SIA „Vanags drošība”, reģ. nr. 40103272390</footer>
 
-<div class="zvans" style="display: none; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; position: sticky; bottom: 0; z-index: 20; padding: 10px 16px; background: #0c0c0d; border-top: 1px solid #3b3b3e">
+<div class="zvans paslepta" style="display: none; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; position: sticky; bottom: 0; z-index: 20; padding: 10px 16px; background: #0c0c0d; border-top: 1px solid #3b3b3e">
 <a href="tel:+37129418399" style="box-sizing: border-box; border: 2px solid #dcdcdc; border-radius: 16px; padding: 10px; text-align: center; text-decoration: none; font-weight: 700; font-size: 18px; line-height: 24px">Zvanīt</a>
 <button type="button" data-open="" style="border: 2px solid #dcdcdc; border-radius: 16px; background: #dcdcdc; color: #0c0c0d; font: 700 18px/24px 'Sofia Sans', sans-serif; padding: 10px; cursor: pointer">Pieteikt</button>
 </div>
+
+
+<div id="reklama" hidden style="position: fixed; inset: 0; z-index: 50; display: flex; padding: 16px; box-sizing: border-box; overflow: auto; background: rgba(0,0,0,.82)">
+<div role="dialog" aria-modal="true" aria-label="Apsardzes piedāvājums" style="width: 100%; max-width: 460px; margin: auto">
+<div style="position: relative; box-sizing: border-box; width: 100%; overflow: hidden; background: #1b1b1d; color: #f1f1f1; font-family: 'Sofia Sans', system-ui, sans-serif; font-size: 18px; line-height: 1.45; border-radius: 16px; text-align: center">
+<img src="./objekti.webp" alt="Vanags Drošība apsargs no muguras" style="display: block; width: 100%; height: clamp(140px, 28vh, 240px); object-fit: cover; object-position: 50% 6%">
+<button type="button" data-adclose aria-label="Aizvērt reklāmu" style="position: absolute; right: 12px; top: 12px; width: 44px; height: 44px; border: 0; border-radius: 22px; background: #1b1b1d; color: #f1f1f1; font: 400 28px/1 'Sofia Sans', sans-serif; cursor: pointer">×</button>
+<div style="padding: 28px">
+<h2 style="margin: 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: clamp(38px, 12.6vw, 56px); line-height: 0.92; text-transform: uppercase">Vajag apsardzi?</h2>
+<p style="margin: 14px 0 22px; color: #d0d0d3">Pastāstiet, kas un kad jāsargā. Piezvanīsim un sagatavosim piedāvājumu.</p>
+<button type="button" data-want style="width: 100%; border: 0; border-radius: 16px; background: #dcdcdc; color: #0c0c0d; font: 700 20px/24px 'Sofia Sans', sans-serif; padding: 16px; cursor: pointer">Saņemt piedāvājumu</button>
+<a href="tel:+37129418399" style="display: block; box-sizing: border-box; margin-top: 10px; border: 2px solid #77777c; border-radius: 16px; padding: 12px; color: #f1f1f1; font-weight: 700; font-size: 18px; line-height: 24px; text-decoration: none">Zvanīt 29 418 399</a>
+</div>
+</div>
+</div>
+</div>
+
 
 
 <div id="logs" hidden style="position: fixed; inset: 0; z-index: 50; display: flex; padding: 16px; box-sizing: border-box; overflow: auto; background: rgba(0,0,0,.82)">
@@ -214,7 +237,7 @@ const err=t=>{$('[role=alert]',L).textContent=t||''};
 function show(n){step=n;$$('[data-step]',L).forEach(d=>d.hidden=d.dataset.step!=n);err();(n==3?$('#vards'):$('[data-step="'+n+'"] button',L)||$('[data-close]',L)).focus()}
 function choose(t){$$('[data-chosen]',L).forEach(s=>s.textContent=t)}
 function close(){L.hidden=true;document.body.style.overflow='';if(from)from.focus()}
-$$('[data-open]').forEach(b=>b.addEventListener('click',()=>{from=b;L.hidden=false;document.body.style.overflow='hidden';choose(b.dataset.open);show(b.dataset.open?2:1)}));
+$$('[data-open]').forEach(b=>b.addEventListener('click',()=>{from=b;done=true;L.hidden=false;document.body.style.overflow='hidden';choose(b.dataset.open);show(b.dataset.open?2:1)}));
 $('[data-close]',L).addEventListener('click',close);
 L.addEventListener('click',e=>{if(e.target===L)close()});
 $$('[data-what]',L).forEach(b=>b.addEventListener('click',()=>{choose(b.textContent.trim());show(2)}));
@@ -228,11 +251,29 @@ $('[data-send]',L).addEventListener('click',()=>{
   if(!$('#piekritu').checked){err('Atzīmējiet piekrišanu, lai varam piezvanīt.');return $('#piekritu').focus()}
   show(4); /* Forma vēl nav pieslēgta: dati nekur netiek sūtīti */
 });
+const J=$('.zvans'),out=e=>{const r=e.getBoundingClientRect();return r.bottom<0||r.top>innerHeight};
+const josla=()=>J.classList.toggle('paslepta',!(out($('#poga-augsa'))&&out($('#poga-leja'))));
+addEventListener('scroll',josla,{passive:true});addEventListener('resize',josla);josla();
+const A=$('#reklama');let done=false,timer=0,back=null;
+try{done=!!sessionStorage.getItem('vanags-reklama')}catch(e){}
+function closeAd(){A.hidden=true;document.body.style.overflow='';if(back)back.focus()}
+function tryAd(){
+  if(done)return;
+  const k=$('#kontakti').getBoundingClientRect();
+  if(!L.hidden||(k.top<innerHeight&&k.bottom>0)){timer=setTimeout(tryAd,1000);return}
+  done=true;try{sessionStorage.setItem('vanags-reklama','1')}catch(e){}
+  back=document.activeElement;A.hidden=false;document.body.style.overflow='hidden';$('[data-want]',A).focus();
+}
+addEventListener('scroll',()=>{if(!timer)timer=setTimeout(tryAd,5000)},{passive:true});
+$('[data-adclose]',A).addEventListener('click',closeAd);
+A.addEventListener('click',e=>{if(e.target===A)closeAd()});
+$('[data-want]',A).addEventListener('click',()=>{closeAd();$('.hero [data-open]').click()});
 document.addEventListener('keydown',e=>{
-  if(L.hidden)return;
-  if(e.key==='Escape')return close();
+  const V=!A.hidden?A:!L.hidden?L:null;
+  if(!V)return;
+  if(e.key==='Escape')return V===A?closeAd():close();
   if(e.key!=='Tab')return;
-  const f=$$('button,input',L).filter(x=>x.offsetParent),a=f[0],z=f[f.length-1];
+  const f=$$('button,input,a[href]',V).filter(x=>x.offsetParent),a=f[0],z=f[f.length-1];
   if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}
   else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}
 });
