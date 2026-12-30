@@ -20,15 +20,15 @@
 @font-face{font-family:'Sofia Sans Extra Condensed';src:url(./sofia-sans-extra-condensed-latin-wght-normal.woff2) format('woff2');font-weight:1 1000;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC}
 
 body{margin:0;background:#0c0c0d}
-a{color:inherit}a:hover{color:#ffffff}
+a{color:inherit}a:hover{color:#f1f1f1}
 .vd button:hover{filter:brightness(1.15)}
 .vd :focus-visible{outline:3px solid #f1f1f1;outline-offset:3px}
-.vd summary{list-style:none;position:relative;padding-right:48px!important}.vd summary::after{content:'+';position:absolute;right:8px;top:20px;font-weight:700;font-size:32px;line-height:30px}.vd details[open]>summary::after{content:'–'}.vd summary::-webkit-details-marker{display:none}
+.vd summary{list-style:none;position:relative;padding-right:48px!important}.vd summary::after{content:'+';position:absolute;right:8px;top:20px;font-weight:700;font-size:32px;line-height:30px;color:#ffc21a}.vd details[open]>summary::after{content:'–'}.vd summary::-webkit-details-marker{display:none}
 .vd .pad{padding-left:max(64px,calc((100% - 1280px)/2));padding-right:max(64px,calc((100% - 1280px)/2))}
 @media(max-width:980px){.vd .pad{padding-left:40px;padding-right:40px}}
 .vd .mob{display:none}
 @media(min-width:1601px){.vd .foto{-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}}
-.vd .grauds{background-image:url(./grain.png);background-size:128px 128px;opacity:.36}
+.vd .grauds{background-image:url(./grain.png);background-size:128px 128px;opacity:.12}
 .vd .stars,.vd .lampa,.vd .nakts{position:absolute;pointer-events:none}
 .vd .nakts{inset:0;background:#070708;opacity:0;animation:nakts 3.4s both}
 .vd .stars{inset:0;opacity:0}
@@ -48,6 +48,8 @@ a{color:inherit}a:hover{color:#ffffff}
 .vd .hero-t button{animation:augsup .8s cubic-bezier(.22,1,.36,1) .9s both}
 @keyframes rindas{from{clip-path:inset(-20% -5% 100% -5%);transform:translateY(28px)}to{clip-path:inset(-20% -5% -20% -5%);transform:none}}
 @keyframes augsup{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.vd .mala{-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}.vd .lente{display:flex;width:max-content;animation:lente 60s linear infinite}.vd .lente:hover{animation-play-state:paused}.vd .lapa{flex:none;width:max-content}
+@keyframes lente{to{transform:translateX(calc(-100% / 3))}}
 .vd .izv{display:none}
 @media(max-width:980px){.vd .izv{display:flex!important}}
 @media(prefers-reduced-motion:reduce){.vd *{animation:none!important;transition:none!important}}
@@ -63,8 +65,8 @@ a{color:inherit}a:hover{color:#ffffff}
 .vd section,.vd footer{text-align:center}.vd footer{justify-content:center!important}.vd h2{text-align:center!important}.vd [aria-label="Pieteikuma forma"] h2{text-align:left!important}.vd summary{padding-left:40px!important;padding-right:40px!important}.vd .liela{max-width:none!important}
 .vd header>a{margin:0 auto!important}.vd .l1{left:89.6%;top:58.4%;width:42%}.vd .l2,.vd .s2{display:none}.vd .s1{-webkit-mask-image:radial-gradient(ellipse 62% 52% at 90% 66%,#000 8%,transparent);mask-image:radial-gradient(ellipse 62% 52% at 90% 66%,#000 8%,transparent)}
 .vd header>.izv{position:absolute;right:10px;top:30px}.vd h1,.vd section p{margin-left:auto!important;margin-right:auto!important}
-.vd .rinda>div,.vd .fin>div>div{justify-content:center}.vd .rinda>button{justify-self:center!important}.vd .fin>img{margin:0 auto}
-.vd .foto{position:relative!important;margin-top:-44px!important}.vd .ena{background:linear-gradient(#0c0c0d,transparent 38%,transparent 86%,#0c0c0d)!important}
+.vd .rinda>div,.vd .fin>div>div{justify-content:center}.vd .rinda>button{justify-self:center!important}.vd .fin>img,.vd .pol>img{margin:0 auto}
+.vd .foto{position:relative!important;margin-top:-44px!important}.vd .ena{background:linear-gradient(#0c0c0d,rgba(12,12,13,0) 34%,rgba(12,12,13,0) 84%,#0c0c0d)!important}
 .vd .duo{grid-template-columns:minmax(0,1fr)!important;gap:40px!important}
 .vd .fin{grid-template-columns:minmax(0,1fr)!important;gap:32px!important}.vd .fin>img{width:150px!important}
 .vd .zvans{display:grid!important;transition:opacity .2s}.vd .zvans.paslepta{visibility:hidden;opacity:0}
@@ -81,19 +83,20 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 <a href="#sakums" style="display: flex; align-items: center; gap: 14px; margin-right: auto; text-decoration: none; white-space: nowrap; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 30px; line-height: 1"><img src="./logo.svg" alt="" style="width: 60px; height: 65px">Vanags Drošība</a>
 <nav style="display: flex; gap: 28px">
 <a href="#pakalpojumi" style="padding: 10px 0; text-decoration: none">Pakalpojumi</a>
-<a href="#pieredze" style="padding: 10px 0; text-decoration: none">Pieredze</a>
+<a href="#klienti" style="padding: 10px 0; text-decoration: none">Klienti</a>
+<a href="#pieredze" style="padding: 10px 0; text-decoration: none">Atsauksmes</a>
 <a href="#jautajumi" style="padding: 10px 0; text-decoration: none">Jautājumi</a>
 <a href="#kontakti" style="padding: 10px 0; text-decoration: none">Kontakti</a>
 </nav>
 <a class="dat" href="tel:+37126407499" style="padding: 10px 0; font-weight: 700; font-size: 20px; text-decoration: none; white-space: nowrap">26 407 499</a>
-<button class="izv" type="button" data-menu aria-label="Atvērt izvēlni" style="display: none; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: #f1f1f1; cursor: pointer"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 8h18M4 18h18"/></svg></button>
+<button class="izv" type="button" data-menu aria-label="Atvērt izvēlni" style="display: none; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: #f1f1f1; cursor: pointer"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 8h18M4 18h18"></path></svg></button>
 </header>
 
 <section class="hero" id="sakums" style="position: relative; min-height: clamp(640px, 62vw, 1040px)">
 <div class="hero-t pad" style="position: relative; z-index: 1; padding-top: 126px">
 <h1 style="margin: 0; max-width: 11.5em; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: clamp(52px, 8.4vw, 136px); line-height: 0.92; text-transform: uppercase; text-wrap: balance">Sargājam objektus, pasākumus un kravas</h1>
 <p style="margin: 20px 0 24px; max-width: 680px; font-size: 20px; line-height: 1.4; text-wrap: balance">Apsargi uz vietas, videonovērošana un signalizācija. Strādājam kopš 2010.&nbsp;gada.</p>
-<button id="poga-augsa" type="button" data-open="" style="border: 0; border-radius: 16px; background: #dcdcdc; color: #0c0c0d; font: 700 18px/24px 'Sofia Sans', sans-serif; padding: 16px 30px; cursor: pointer">Pieteikt apsardzi</button>
+<button id="poga-augsa" type="button" data-open="" style="border: 0; border-radius: 16px; background: #ffc21a; color: #0c0c0d; font: 700 18px/24px 'Sofia Sans', sans-serif; padding: 16px 30px; cursor: pointer">Pieteikt apsardzi</button>
 </div>
 <div class="foto" style="overflow: hidden; position: absolute; left: 0; right: 0; bottom: 0; max-width: 1600px; margin: 0 auto">
 <img class="dat" src="./hero.webp" alt="Divi Vanags Drošība apsargi pie uzņēmuma automašīnām" style="display: block; width: 100%; aspect-ratio: 1920 / 1054; object-fit: cover">
@@ -104,7 +107,50 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 <div class="lampa l1" aria-hidden="true"></div>
 <div class="lampa l2" aria-hidden="true"></div>
 <div class="grauds" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none"></div>
-<div class="ena" style="position: absolute; inset: 0; pointer-events: none; background: linear-gradient(#0c0c0d, rgba(12,12,13,.84) 24%, rgba(12,12,13,.3) 48%, transparent 64%, #0c0c0d)"></div>
+<div class="ena" style="position: absolute; inset: 0; pointer-events: none; background: linear-gradient(#0c0c0d 4%, rgba(12,12,13,.9) 26%, rgba(12,12,13,.62) 44%, rgba(12,12,13,0) 62%, rgba(12,12,13,0) 80%, #0c0c0d)"></div>
+</div>
+</section>
+
+<section id="klienti" aria-label="Mūsu klienti" style="color: #f1f1f1; overflow: hidden; padding: 52px 0 0">
+<h2 class="pad" style="margin: 0 0 32px; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 40px; line-height: 1; text-transform: uppercase; text-align: center; color: #FFFFFF">Mūsu klienti</h2>
+<div class="mala"><div class="lente">
+<div class="lapa"><div style="display: flex; gap: 72px; width: max-content; padding-right: 72px; background: #0c0c0d; color: #f1f1f1; font-family: 'Sofia Sans', system-ui, sans-serif">
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./rfs.webp" alt="RFS" style="display: block; height: 92px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./rigas-dome.webp" alt="Rīgas dome" style="display: block; height: 58px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./riga-fc.webp" alt="Riga FC" style="display: block; height: 94px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./lnk.webp" alt="LNK Industries" style="display: block; height: 32px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./auda.webp" alt="FK Auda" style="display: block; height: 96px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./ministrija.webp" alt="Kultūras ministrija" style="display: block; height: 104px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./daugavpils.webp" alt="BFC Daugavpils" style="display: block; height: 96px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./maza-gilde.webp" alt="Mazā ģilde" style="display: block; height: 62px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./zelli.webp" alt="Rīgas Zeļļi" style="display: block; height: 96px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./lnk-boxing.webp" alt="" style="display: block; height: 78px; width: auto; max-width: none">LNK Boxing</div>
+</div></div>
+<div class="lapa" aria-hidden="true"><div style="display: flex; gap: 72px; width: max-content; padding-right: 72px; background: #0c0c0d; color: #f1f1f1; font-family: 'Sofia Sans', system-ui, sans-serif">
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./rfs.webp" alt="RFS" style="display: block; height: 92px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./rigas-dome.webp" alt="Rīgas dome" style="display: block; height: 58px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./riga-fc.webp" alt="Riga FC" style="display: block; height: 94px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./lnk.webp" alt="LNK Industries" style="display: block; height: 32px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./auda.webp" alt="FK Auda" style="display: block; height: 96px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./ministrija.webp" alt="Kultūras ministrija" style="display: block; height: 104px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./daugavpils.webp" alt="BFC Daugavpils" style="display: block; height: 96px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./maza-gilde.webp" alt="Mazā ģilde" style="display: block; height: 62px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./zelli.webp" alt="Rīgas Zeļļi" style="display: block; height: 96px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./lnk-boxing.webp" alt="" style="display: block; height: 78px; width: auto; max-width: none">LNK Boxing</div>
+</div></div>
+<div class="lapa" aria-hidden="true"><div style="display: flex; gap: 72px; width: max-content; padding-right: 72px; background: #0c0c0d; color: #f1f1f1; font-family: 'Sofia Sans', system-ui, sans-serif">
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./rfs.webp" alt="RFS" style="display: block; height: 92px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./rigas-dome.webp" alt="Rīgas dome" style="display: block; height: 58px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./riga-fc.webp" alt="Riga FC" style="display: block; height: 94px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./lnk.webp" alt="LNK Industries" style="display: block; height: 32px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./auda.webp" alt="FK Auda" style="display: block; height: 96px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./ministrija.webp" alt="Kultūras ministrija" style="display: block; height: 104px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./daugavpils.webp" alt="BFC Daugavpils" style="display: block; height: 96px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./maza-gilde.webp" alt="Mazā ģilde" style="display: block; height: 62px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./zelli.webp" alt="Rīgas Zeļļi" style="display: block; height: 96px; width: auto; max-width: none"></div>
+<div style="flex: none; display: flex; align-items: center; gap: 14px; height: 104px; white-space: nowrap; font-weight: 700; font-size: 22px"><img src="./lnk-boxing.webp" alt="" style="display: block; height: 78px; width: auto; max-width: none">LNK Boxing</div>
+</div></div>
+</div>
 </div>
 </section>
 
@@ -115,40 +161,44 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 <div style="position: relative"><img src="./objekti.webp" alt="Apsargs formā ar uzrakstu Vanags Drošība uz muguras" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div class="grauds" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none"></div></div>
 <h3 style="margin: 24px 0 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 44px; line-height: 1.05">Objektu apsardze</h3>
 <p style="margin: 10px 0 6px; max-width: 540px; color: #bcbcc0">Apsargs jūsu objektā visu diennakti vai noteiktās stundās. Uzrauga īpašumu, uztur kārtību un rīkojas uzreiz.</p>
-<button type="button" data-open="Objekts vai īpašums" style="border: 0; background: none; color: #f1f1f1; font: 700 17px/24px 'Sofia Sans', sans-serif; padding: 10px 0; min-height: 44px; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; cursor: pointer">Pieteikt objekta apsardzi</button>
+<button type="button" data-open="Objekts vai īpašums" style="border: 0; background: none; color: #f1f1f1; font: 700 17px/24px 'Sofia Sans', sans-serif; padding: 10px 0; min-height: 44px; text-decoration: underline; text-decoration-color: #ffc21a; text-decoration-thickness: 3px; text-underline-offset: 5px; cursor: pointer">Pieteikt objekta apsardzi</button>
 </article>
 <article>
 <div style="position: relative"><img src="./pasakumi.webp" alt="Divi apsargi laukuma malā telpu futbola spēlē" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><div class="grauds" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none"></div></div>
 <h3 style="margin: 24px 0 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 44px; line-height: 1.05">Pasākumu apsardze</h3>
 <p style="margin: 10px 0 6px; max-width: 540px; color: #bcbcc0">Sporta spēles, klubi un pasākumi ārpus telpām. Komanda novērš konfliktus un aiztur pārkāpējus.</p>
-<button type="button" data-open="Pasākums" style="border: 0; background: none; color: #f1f1f1; font: 700 17px/24px 'Sofia Sans', sans-serif; padding: 10px 0; min-height: 44px; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; cursor: pointer">Pieteikt pasākuma apsardzi</button>
+<button type="button" data-open="Pasākums" style="border: 0; background: none; color: #f1f1f1; font: 700 17px/24px 'Sofia Sans', sans-serif; padding: 10px 0; min-height: 44px; text-decoration: underline; text-decoration-color: #ffc21a; text-decoration-thickness: 3px; text-underline-offset: 5px; cursor: pointer">Pieteikt pasākuma apsardzi</button>
 </article>
 </div>
 <div style="margin-top: 72px">
 <div class="rinda" style="display: grid; grid-template-columns: minmax(0, 1fr) calc(50% - 128px) 80px; gap: 32px; align-items: center; padding: 32px 0; border-top: 1px solid #3b3b3e">
 <h3 style="margin: 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 34px; line-height: 1.05">Video un signalizācija</h3>
 <p style="margin: 0; color: #bcbcc0">Videonovērošana, apsardzes un ugunsdrošības signalizācija, piekļuves kontrole. Projektējam, uzstādām un apkopjam.</p>
-<button type="button" data-open="Video un signalizācija" aria-label="Pieteikt video un signalizāciju" style="justify-self: start; border: 0; background: none; color: #f1f1f1; font: 700 17px/24px 'Sofia Sans', sans-serif; padding: 10px 0; min-height: 44px; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; cursor: pointer">Pieteikt</button>
+<button type="button" data-open="Video un signalizācija" aria-label="Pieteikt video un signalizāciju" style="justify-self: start; border: 0; background: none; color: #f1f1f1; font: 700 17px/24px 'Sofia Sans', sans-serif; padding: 10px 0; min-height: 44px; text-decoration: underline; text-decoration-color: #ffc21a; text-decoration-thickness: 3px; text-underline-offset: 5px; cursor: pointer">Pieteikt</button>
 </div>
 <div class="rinda" style="display: grid; grid-template-columns: minmax(0, 1fr) calc(50% - 128px) 80px; gap: 32px; align-items: center; padding: 32px 0; border-top: 1px solid #3b3b3e">
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px"><h3 style="margin: 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 34px; line-height: 1.05">Kravu un vērtību pavadīšana</h3></div>
 <p style="margin: 0; color: #bcbcc0">Pavadām kravas auto vai visu kolonnu jebkur Latvijā, ar mūsu vai jūsu transportu.</p>
-<button type="button" data-open="Krava vai vērtības" aria-label="Pieteikt kravu un vērtību pavadīšanu" style="justify-self: start; border: 0; background: none; color: #f1f1f1; font: 700 17px/24px 'Sofia Sans', sans-serif; padding: 10px 0; min-height: 44px; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; cursor: pointer">Pieteikt</button>
+<button type="button" data-open="Krava vai vērtības" aria-label="Pieteikt kravu un vērtību pavadīšanu" style="justify-self: start; border: 0; background: none; color: #f1f1f1; font: 700 17px/24px 'Sofia Sans', sans-serif; padding: 10px 0; min-height: 44px; text-decoration: underline; text-decoration-color: #ffc21a; text-decoration-thickness: 3px; text-underline-offset: 5px; cursor: pointer">Pieteikt</button>
 </div>
 <div class="rinda" style="display: grid; grid-template-columns: minmax(0, 1fr) calc(50% - 128px) 80px; gap: 32px; align-items: center; padding: 32px 0; border-top: 1px solid #3b3b3e">
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px"><h3 style="margin: 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 34px; line-height: 1.05">Miesassargi</h3></div>
 <p style="margin: 0; color: #bcbcc0">Personas apsardze. Sargi papildus apsardzes sertifikātam ir pabeiguši miesassarga kursu.</p>
-<button type="button" data-open="Persona" aria-label="Pieteikt miesassargu" style="justify-self: start; border: 0; background: none; color: #f1f1f1; font: 700 17px/24px 'Sofia Sans', sans-serif; padding: 10px 0; min-height: 44px; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; cursor: pointer">Pieteikt</button>
+<button type="button" data-open="Persona" aria-label="Pieteikt miesassargu" style="justify-self: start; border: 0; background: none; color: #f1f1f1; font: 700 17px/24px 'Sofia Sans', sans-serif; padding: 10px 0; min-height: 44px; text-decoration: underline; text-decoration-color: #ffc21a; text-decoration-thickness: 3px; text-underline-offset: 5px; cursor: pointer">Pieteikt</button>
 </div>
 </div>
 </section>
 
-<section id="pieredze" style="background: #dcdcdc; color: #0c0c0d">
+<section id="pieredze" style="background: #1b1b1d">
 <div style="position: relative"><img src="./komanda.webp" alt="Vienpadsmit Vanags Drošība darbinieki uzvalkos pie Zemgales Olimpiskā centra" style="display: block; width: 100%; max-height: 640px; object-fit: cover; object-position: 50% 62%"><div class="grauds" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none"></div></div>
 
 <div class="pad" style="padding-top: clamp(72px, 8vw, 120px); padding-bottom: clamp(72px, 8vw, 120px)">
 <h2 style="margin: 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: clamp(44px, 5.4vw, 84px); line-height: 0.92; text-transform: uppercase; text-align: start">Atsauksmes par mums</h2>
-<div class="duo" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 32px; margin-top: 56px">
+<div class="duo pol" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; align-items: center; margin-top: 56px; margin-bottom: 72px">
+<div><h3 style="margin: 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: clamp(40px, 4.4vw, 64px); line-height: 1">Valsts policijas pateicība</h3><p style="margin: 16px 0 0; max-width: 540px; font-size: 20px; line-height: 1.45">Valsts policijas Rīgas reģiona pārvalde 2026. gada novembrī pateicās SIA „Vanags drošība” valdes loceklim Ērikam Opeņhovskim par sekmīgu sadarbību.</p></div>
+<img src="./policija.webp" alt="Valsts policijas Rīgas reģiona pārvaldes pateicība SIA Vanags drošība valdes loceklim Ērikam Opeņhovskim par sekmīgu sadarbību" style="display: block; box-sizing: border-box; width: 100%; max-width: 520px; height: auto">
+</div>
+<div class="duo" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 32px; padding-top: 56px; border-top: 1px solid #3b3b3e">
 <div><h3 style="margin: 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 36px; line-height: 1.05">Latvijas Futbola federācija</h3><p style="margin: 8px 0 0; max-width: 580px">Pateicība par sadarbību 2011./2012. gada telpu futbola čempionāta organizēšanā.</p></div>
 <div><h3 style="margin: 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 36px; line-height: 1.05">Ormus</h3><p style="margin: 8px 0 0; max-width: 580px">Kokmateriālu krautuvju apsardze pie cirsmām. „Apsardze tika veikta kvalitatīvi.”</p></div>
 <div><h3 style="margin: 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 36px; line-height: 1.05">Nikars</h3><p style="margin: 8px 0 0; max-width: 580px">Fiziskā apsardze Valmierā 2010. gadā. Darbi paveikti „kvalitatīvi un par samērīgu cenu”.</p></div>
@@ -172,9 +222,9 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 <img src="./logo.svg" alt="Vanags Drošība logo" style="display: block; width: 360px; height: auto">
 <div>
 <h2 style="margin: 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: clamp(44px, 5.4vw, 84px); line-height: 0.92; text-transform: uppercase; text-wrap: balance">Pastāstiet, kas jāsargā</h2>
-<button class="liela" id="poga-leja" type="button" data-open="" style="margin: 28px 0; border: 0; border-radius: 16px; background: #dcdcdc; color: #0c0c0d; font: 700 32px/1 'Sofia Sans', sans-serif; padding: 0 16px; cursor: pointer; width: 100%; max-width: 340px; height: 72px; white-space: nowrap">Pieteikt apsardzi</button>
+<button class="liela" id="poga-leja" type="button" data-open="" style="margin: 28px 0; border: 0; border-radius: 16px; background: #ffc21a; color: #0c0c0d; font: 700 32px/1 'Sofia Sans', sans-serif; padding: 0 16px; cursor: pointer; width: 100%; max-width: 340px; height: 72px; white-space: nowrap">Pieteikt apsardzi</button>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px"><a href="tel:+37126407499" style="font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 48px; line-height: 1.1; text-decoration: none">26 407 499</a></div>
-<a href="https://wa.me/37126407499?text=Labdien%21%20V%C4%93los%20sa%C5%86emt%20apsardzes%20pied%C4%81v%C4%81jumu." target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 2px solid #77777c; border-radius: 16px; font-weight: 700; font-size: 18px; line-height: 24px; text-decoration: none; margin: 12px 0 8px; padding: 12px 24px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c-.8 3 3.500 7.500 6.500 6.500l.7-1.700-2.200-1.100-.9.900c-1-.4-1.900-1.300-2.300-2.300l.9-.9-1.100-2.200z"/></svg>Rakstīt WhatsApp</a>
+<a href="https://wa.me/37126407499?text=Labdien%21%20V%C4%93los%20sa%C5%86emt%20apsardzes%20pied%C4%81v%C4%81jumu." target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 2px solid #77777c; border-radius: 16px; font-weight: 700; font-size: 18px; line-height: 24px; text-decoration: none; margin: 12px 0 8px; padding: 12px 24px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"></path><path d="M9 8.5c-.8 3 3.500 7.500 6.500 6.500l.7-1.700-2.200-1.100-.9.900c-1-.4-1.900-1.300-2.300-2.300l.9-.9-1.100-2.200z"></path></svg>Rakstīt WhatsApp</a>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 8px"><a href="mailto:info@vanagsdrosiba.lv">info@vanagsdrosiba.lv</a></div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 8px"><span>Smilgu iela 3, Rīga, LV-1024</span></div>
 </div>
@@ -183,10 +233,10 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 <footer class="pad" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding-top: 28px; padding-bottom: 28px; border-top: 1px solid #3b3b3e; font-size: 15px; color: #bcbcc0"><span>SIA „Vanags drošība”, reģ. nr. 40103272390</span><span>Izmantojot šo lapu, jūs piekrītat mūsu <a href="privatuma-politika.html">privātuma politikai</a>.</span></footer>
 
 <div class="zvans paslepta" style="display: none; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 48px 48px; gap: 8px; position: sticky; bottom: 0; z-index: 20; padding: 10px 16px; background: #0c0c0d; border-top: 1px solid #3b3b3e">
-<a href="tel:+37126407499" style="box-sizing: border-box; border: 2px solid #dcdcdc; border-radius: 16px; padding: 10px; text-align: center; text-decoration: none; font-weight: 700; font-size: 18px; line-height: 24px">Zvanīt</a>
-<button type="button" data-open="" style="border: 2px solid #dcdcdc; border-radius: 16px; background: #dcdcdc; color: #0c0c0d; font: 700 18px/24px 'Sofia Sans', sans-serif; padding: 10px; cursor: pointer">Pieteikt</button>
-<a href="https://wa.me/37126407499?text=Labdien%21%20V%C4%93los%20sa%C5%86emt%20apsardzes%20pied%C4%81v%C4%81jumu." target="_blank" rel="noopener" aria-label="Rakstīt WhatsApp" style="box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 2px solid #77777c; border-radius: 16px; min-height: 48px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c-.8 3 3.500 7.500 6.500 6.500l.7-1.700-2.200-1.100-.9.900c-1-.4-1.900-1.300-2.300-2.300l.9-.9-1.100-2.200z"/></svg></a>
-<button type="button" data-menu aria-label="Atvērt izvēlni" style="display: flex; align-items: center; justify-content: center; padding: 0; border: 2px solid #dcdcdc; border-radius: 16px; background: none; color: #f1f1f1; cursor: pointer"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 8h18M4 18h18"/></svg></button>
+<a href="tel:+37126407499" style="box-sizing: border-box; border: 2px solid #f1f1f1; border-radius: 16px; padding: 10px; text-align: center; text-decoration: none; font-weight: 700; font-size: 18px; line-height: 24px">Zvanīt</a>
+<button type="button" data-open="" style="border: 2px solid #ffc21a; border-radius: 16px; background: #ffc21a; color: #0c0c0d; font: 700 18px/24px 'Sofia Sans', sans-serif; padding: 10px; cursor: pointer">Pieteikt</button>
+<a href="https://wa.me/37126407499?text=Labdien%21%20V%C4%93los%20sa%C5%86emt%20apsardzes%20pied%C4%81v%C4%81jumu." target="_blank" rel="noopener" aria-label="Rakstīt WhatsApp" style="box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 2px solid #77777c; border-radius: 16px; min-height: 48px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"></path><path d="M9 8.5c-.8 3 3.500 7.500 6.500 6.500l.7-1.700-2.200-1.100-.9.900c-1-.4-1.900-1.300-2.300-2.300l.9-.9-1.100-2.200z"></path></svg></a>
+<button type="button" data-menu aria-label="Atvērt izvēlni" style="display: flex; align-items: center; justify-content: center; padding: 0; border: 2px solid #f1f1f1; border-radius: 16px; background: none; color: #f1f1f1; cursor: pointer"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 8h18M4 18h18"></path></svg></button>
 </div>
 
 
@@ -194,11 +244,12 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 <button id="izv-aizvert" type="button" data-menuclose aria-label="Aizvērt izvēlni" style="align-self: flex-end; width: 48px; height: 48px; padding: 0; border: 0; background: none; color: #f1f1f1; font: 400 34px/1 'Sofia Sans', sans-serif; cursor: pointer">×</button>
 <div style="margin: auto 0">
 <a href="#pakalpojumi" data-menuclose style="display: block; padding: 10px 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 52px; line-height: 1; text-transform: uppercase; text-decoration: none">Pakalpojumi</a>
-<a href="#pieredze" data-menuclose style="display: block; padding: 10px 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 52px; line-height: 1; text-transform: uppercase; text-decoration: none">Pieredze</a>
+<a href="#klienti" data-menuclose style="display: block; padding: 10px 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 52px; line-height: 1; text-transform: uppercase; text-decoration: none">Klienti</a>
+<a href="#pieredze" data-menuclose style="display: block; padding: 10px 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 52px; line-height: 1; text-transform: uppercase; text-decoration: none">Atsauksmes</a>
 <a href="#jautajumi" data-menuclose style="display: block; padding: 10px 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 52px; line-height: 1; text-transform: uppercase; text-decoration: none">Jautājumi</a>
 <a href="#kontakti" data-menuclose style="display: block; padding: 10px 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: 52px; line-height: 1; text-transform: uppercase; text-decoration: none">Kontakti</a>
 </div>
-<a href="tel:+37126407499" style="display: block; border-radius: 16px; background: #dcdcdc; color: #0c0c0d; padding: 16px; font-weight: 700; font-size: 20px; line-height: 24px; text-decoration: none">Zvanīt 26 407 499</a>
+<a href="tel:+37126407499" style="display: block; border-radius: 16px; background: #ffc21a; color: #0c0c0d; padding: 16px; font-weight: 700; font-size: 20px; line-height: 24px; text-decoration: none">Zvanīt 26 407 499</a>
 </div>
 
 
@@ -211,7 +262,7 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 <div style="padding: 28px">
 <h2 style="margin: 0; font-family: 'Sofia Sans Extra Condensed', sans-serif; font-weight: 800; font-size: clamp(38px, 12.6vw, 56px); line-height: 0.92; text-transform: uppercase">Vajag apsardzi?</h2>
 <p style="margin: 14px 0 22px; color: #d0d0d3">Pastāstiet, kas un kad jāsargā. Piezvanīsim un sagatavosim piedāvājumu.</p>
-<button type="button" data-want style="width: 100%; border: 0; border-radius: 16px; background: #dcdcdc; color: #0c0c0d; font: 700 20px/24px 'Sofia Sans', sans-serif; padding: 16px; cursor: pointer">Saņemt piedāvājumu</button>
+<button type="button" data-want style="width: 100%; border: 0; border-radius: 16px; background: #ffc21a; color: #0c0c0d; font: 700 20px/24px 'Sofia Sans', sans-serif; padding: 16px; cursor: pointer">Saņemt piedāvājumu</button>
 <a href="tel:+37126407499" style="display: block; box-sizing: border-box; margin-top: 10px; border: 2px solid #77777c; border-radius: 16px; padding: 12px; color: #f1f1f1; font-weight: 700; font-size: 18px; line-height: 24px; text-decoration: none">Zvanīt 26 407 499</a>
 </div>
 </div>
@@ -262,7 +313,7 @@ html{scroll-behavior:smooth}[hidden]{display:none!important}
 <input id="vards" type="text" autocomplete="name" style="box-sizing: border-box; width: 100%; padding: 12px 14px; font: 400 17px/24px 'Sofia Sans', sans-serif; color: #f1f1f1; background: #0c0c0d; border: 1px solid #77777c; border-radius: 12px">
 <label for="talrunis" style="display: block; margin: 18px 0 6px; font-size: 15px">Tālrunis</label>
 <input id="talrunis" type="tel" autocomplete="tel" placeholder="29 123 456" style="box-sizing: border-box; width: 100%; padding: 12px 14px; font: 400 17px/24px 'Sofia Sans', sans-serif; color: #f1f1f1; background: #0c0c0d; border: 1px solid #77777c; border-radius: 12px">
-<a href="paldies.html" data-send style="display: block; box-sizing: border-box; text-align: center; text-decoration: none; margin-top: 18px; border: 0; border-radius: 16px; background: #dcdcdc; color: #0c0c0d; font: 700 18px/24px 'Sofia Sans', sans-serif; padding: 16px; cursor: pointer">Nosūtīt pieteikumu</a>
+<a href="paldies.html" data-send style="display: block; box-sizing: border-box; text-align: center; text-decoration: none; margin-top: 18px; border: 0; border-radius: 16px; background: #ffc21a; color: #0c0c0d; font: 700 18px/24px 'Sofia Sans', sans-serif; padding: 16px; cursor: pointer">Nosūtīt pieteikumu</a>
 <p style="margin: 12px 0 0; font-size: 15px; line-height: 21px; color: #bcbcc0">Nosūtot pieteikumu, jūs piekrītat mūsu <a href="privatuma-politika.html" target="_blank" rel="noopener" style="color: #f1f1f1">privātuma politikai</a>.</p>
 <p role="alert" style="margin: 10px 0 0; min-height: 26px; font-weight: 600; color: #ffb3a8"></p>
 <button type="button" data-back style="min-height: 44px; padding: 0; border: 0; background: none; color: #bcbcc0; font: 500 16px 'Sofia Sans', sans-serif; cursor: pointer">← Atpakaļ</button>
@@ -304,7 +355,7 @@ $$('[data-menu]').forEach(b=>b.addEventListener('click',()=>{nb=b;N.hidden=false
 $$('[data-menuclose]',N).forEach(b=>b.addEventListener('click',()=>closeMenu(b.tagName==='BUTTON')));
 /* Bloki zem pirmā ekrāna klusi ienāk, vienreiz. Bez JS vai ar izslēgtu kustību viss ir redzams. */
 if(window.IntersectionObserver&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
-  const list=$$('.vd section:not(.hero) h2,.vd article,.vd .rinda,.vd #pieredze .duo > div,.vd details,.vd .fin > img').filter(e=>e.getBoundingClientRect().top>innerHeight);
+  const list=$$('.vd section:not(.hero):not(#klienti) h2,.vd article,.vd .rinda,.vd #pieredze .duo > div,.vd details,.vd .fin > img').filter(e=>e.getBoundingClientRect().top>innerHeight);
   const io=new IntersectionObserver(seen=>seen.filter(x=>x.isIntersecting).forEach((x,i)=>{
     io.unobserve(x.target);x.target.style.opacity='';
     x.target.animate([{opacity:0,transform:'translateY(28px)'},{opacity:1,transform:'none'}],{duration:700,delay:i*90,easing:'cubic-bezier(.22,1,.36,1)',fill:'backwards'});
